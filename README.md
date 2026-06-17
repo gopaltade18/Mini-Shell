@@ -1,10 +1,4 @@
-/*
-Purpose:
 
-Explains your project.
-Helps examiner/interviewer understand the project quickly.
-Required when uploading to GitHub.
-*/
 # Mini Shell Project
 
 ## Overview
